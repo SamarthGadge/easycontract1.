@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EasyContract — Court-Ready Digital Agreements in 60 Seconds</title>
+  <meta name="description" content="Zero-lawyer micro-agreements powered by WebAuthn biometrics, ECDSA P-256 PKI, SHA-256 cryptography, and BSA Section 63 digital evidence compliance." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="film-grain" aria-hidden="true"></div>
+  <div class="obsidian-grid" aria-hidden="true"></div>
+
+  <!-- ======================================================================
+       NAVBAR (Ref: Image 5)
+       ====================================================================== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-mark">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <rect x="2" y="2" width="24" height="24" rx="5" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+            <rect x="7" y="7" width="14" height="14" rx="2" stroke="#FF2A3C" stroke-width="1.4"/>
+            <rect x="11.5" y="11.5" width="5" height="5" fill="#FF2A3C"/>
+            <circle cx="2" cy="2" r="1.5" fill="#fff"/>
+            <circle cx="26" cy="26" r="1.5" fill="#FF2A3C"/>
+          </svg>
+        </span>
+        <span>EasyContract</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#platform">Platform</a></li>
+        <li><a href="#architecture">Architecture</a></li>
+        <li><a href="#create">Studio</a></li>
+        <li><a href="#verify">Verify</a></li>
+        <li><a href="#lifecycle">Lifecycle</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#verify" class="btn btn-secondary btn-sm">/verify Portal</a>
+        <a href="#create" class="btn btn-crimson btn-sm">Launch Studio</a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================================================================
+       HERO SECTION (Ref: Image 5 + Image 2)
+       ====================================================================== -->
+  <section class="hero" id="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="section-eyebrow">
+          <span class="pulse-dot"></span>
+          <span>Team Quantum Minds · BSA Sec. 63 &amp; IT Act 2000</span>
+        </div>
+        <h1 class="hero-headline">
+          Turn WhatsApp deals into <span class="highlight-crimson">court-ready contracts</span> in 60 seconds.
+        </h1>
+        <p class="hero-subcopy">
+          Zero-lawyer micro-agreements for ₹500–₹5L deals—powered by WebAuthn thumbprint biometrics, ECDSA P-256 dual-key PKI, SHA-256 sealing, and Indian digital evidence law.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#create" class="btn btn-primary">Create Agreement →</a>
+          <a href="#verify" class="btn btn-secondary">Verify PDF Tamper</a>
+        </div>
+
+        <div class="hero-telemetry-strip">
+          <div class="telemetry-cell">
+            <div class="label">Biometric Auth</div>
+            <div class="val">WebAuthn L3</div>
+          </div>
+          <div class="telemetry-cell">
+            <div class="label">Asymmetric PKI</div>
+            <div class="val">ECDSA P-256</div>
+          </div>
+          <div class="telemetry-cell">
+            <div class="label">Integrity Proof</div>
+            <div class="val">SHA-256 Chain</div>
+          </div>
+          <div class="telemetry-cell">
+            <div class="label">Court Evidence</div>
+            <div class="val">BSA Sec. 63</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Hero CAD Viewport (Ref: Image 5) -->
+      <div class="hero-visual-stage cad-box">
+        <span class="cad-dot tl"></span>
+        <span class="cad-dot tr crimson"></span>
+        <span class="cad-dot bl crimson"></span>
+        <span class="cad-dot br"></span>
+
+        <canvas id="hero-cad-canvas"></canvas>
+
+        <div class="hero-cad-overlay">
+          <div class="cad-subframe" style="top: 12%; left: 10%; width: 28%; height: 28%;">
+            <span class="coord-tag">1.875</span>
+            <span class="cad-dot tl"></span><span class="cad-dot br"></span>
+          </div>
+          <div class="cad-subframe" style="top: 28%; left: 50%; width: 34%; height: 42%; border-color: rgba(255,42,60,0.4);">
+            <span class="coord-tag" style="color:#ff6b78;">1.618 · P-256</span>
+            <span class="cad-dot tr crimson"></span><span class="cad-dot bl"></span>
+          </div>
+          <div class="cad-subframe" style="bottom: 14%; left: 18%; width: 26%; height: 24%;">
+            <span class="coord-tag">1.500</span>
+            <span class="cad-dot tl"></span><span class="cad-dot br crimson"></span>
+          </div>
+        </div>
+
+        <div class="hero-corner-meta">
+          <span>SHA-256 // ZERO-KNOWLEDGE VAULT</span>
+          <span id="live-ist-clock">IST UTC+05:30</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       THE PROBLEM & TARGET SEGMENTS (Slides 2 & 3 · Ref: Image 2 Watermark)
+       ====================================================================== -->
+  <section id="platform">
+    <div class="watermark-backdrop" aria-hidden="true">
+      <div class="watermark-numeral">63</div>
+    </div>
+    <div class="edge-micro-left">
+      IT ACT 2000 SEC. 3(1)<br/>
+      BSA 2023 SEC. 63<br/>
+      90%+ UNDER ₹1,00,000
+    </div>
+    <div class="edge-micro-right">
+      19.0760° N · 72.8777° E<br/>
+      MICRO-AGREEMENT ENGINE<br/>
+      ZERO STAMP FRICTION
+    </div>
+
+    <div class="container">
+      <div class="section-eyebrow"><span class="pulse-dot"></span><span>The Informal Contract Gap</span></div>
+      <h2 class="section-title">Millions of everyday deals happen with zero legal protection.</h2>
+      <p class="section-subtitle">
+        Over 90% of everyday agreements under ₹1,00,000 rely on verbal handshakes, WhatsApp chats, or editable PDFs—leaving both parties exposed to payment ghosting and unenforceable claims.
+      </p>
+
+      <div class="three-col-grid">
+        <div class="problem-card cad-box">
+          <span class="cad-dot tl"></span><span class="cad-dot br crimson"></span>
+          <div class="problem-num"><span>01 // ENFORCEABILITY</span><span>CHATS &ne; EVIDENCE</span></div>
+          <h3>Zero Enforceability on Chats</h3>
+          <p>WhatsApp screenshots and verbal promises lack statutory authentication under Indian evidence law, fueling "I never agreed to that" disputes and payment ghosting.</p>
+        </div>
+        <div class="problem-card cad-box">
+          <span class="cad-dot tl"></span><span class="cad-dot br crimson"></span>
+          <div class="problem-num"><span>02 // COST FRICTION</span><span>₹1,500–₹5,000+</span></div>
+          <h3>Prohibitive Legal &amp; Stamp Friction</h3>
+          <p>Hiring a lawyer or executing physical stamp paper costs ₹1,500–₹5,000+ and takes days—making formal protection impractical for fast ₹500–₹5L micro-deals.</p>
+        </div>
+        <div class="problem-card cad-box">
+          <span class="cad-dot tl"></span><span class="cad-dot br crimson"></span>
+          <div class="problem-num"><span>03 // FORGERY &amp; RISK</span><span>UNAUDITED PDFS</span></div>
+          <h3>Trivial Forgery &amp; Predatory Clauses</h3>
+          <p>Standard PDFs can be altered in seconds with free online tools, while non-lawyers routinely sign hidden lock-ins, unlimited revisions, or one-sided liability clauses.</p>
+        </div>
+      </div>
+
+      <div class="four-col-grid" style="margin-top: 40px;">
+        <div class="segment-card cad-box">
+          <span class="segment-tag">FREELANCERS &amp; CREATORS</span>
+          <h4>Scope &amp; Payout Protection</h4>
+          <p>Prevents scope creep, delayed milestone payouts, and client ghosting after final source file handover.</p>
+        </div>
+        <div class="segment-card cad-box">
+          <span class="segment-tag">STUDENTS &amp; TENANTS</span>
+          <h4>PG &amp; Flat Deposits (&le; 11 Mo)</h4>
+          <p>Locks security deposit refund terms, notice periods, and wear-and-tear clauses before moving in.</p>
+        </div>
+        <div class="segment-card cad-box">
+          <span class="segment-tag">SHOPKEEPERS &amp; EVENTS</span>
+          <h4>Vendor SLAs &amp; Deliverables</h4>
+          <p>Eliminates event-day no-shows, last-minute price hikes, and unfulfilled sponsorship deliverables.</p>
+        </div>
+        <div class="segment-card cad-box">
+          <span class="segment-tag">P2P PERSONAL LENDERS</span>
+          <h4>₹10K–₹50K Verified IOUs</h4>
+          <p>Documents exact repayment dates, UPI transfers, and grace periods between friends or colleagues.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       4-STAGE SOLUTION ARCHITECTURE (Slide 4 · Ref: Image 1 Geometric Glyphs)
+       ====================================================================== -->
+  <section id="architecture">
+    <div class="container">
+      <div class="section-eyebrow"><span class="pulse-dot"></span><span>Solution Architecture</span></div>
+      <h2 class="section-title">A complete lifecycle engine: casual chat to court-admissible proof.</h2>
+      <p class="section-subtitle">
+        Four cryptographically linked stages transform unstructured WhatsApp messages into self-verifying digital evidence in under 60 seconds.
+      </p>
+
+      <div class="four-col-grid">
+        <!-- Stage 1 -->
+        <div class="stage-card cad-box">
+          <span class="cad-dot tl"></span><span class="cad-dot tr crimson"></span>
+          <div class="node-glyph-wrap">
+            <svg width="88" height="88" viewBox="0 0 88 88" fill="none">
+              <line x1="14" y1="14" x2="74" y2="74" stroke="rgba(255,42,60,0.45)" stroke-width="1"/>
+              <line x1="74" y1="14" x2="14" y2="74" stroke="rgba(255,42,60,0.45)" stroke-width="1"/>
+              <line x1="44" y1="12" x2="44" y2="76" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+              <line x1="12" y1="44" x2="76" y2="44" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+              <rect x="33" y="33" width="22" height="22" stroke="#FF2A3C" stroke-width="1.2" fill="rgba(255,42,60,0.16)"/>
+              <rect x="39" y="39" width="10" height="10" fill="#FF2A3C"/>
+              <rect x="11" y="11" width="6" height="6" fill="#FF2A3C"/>
+              <rect x="71" y="11" width="6" height="6" fill="#FF2A3C"/>
+              <rect x="11" y="71" width="6" height="6" fill="#FF2A3C"/>
+              <rect x="71" y="71" width="6" height="6" fill="#FF2A3C"/>
+              <rect x="40" y="21" width="8" height="8" fill="#fff"/>
+              <rect x="40" y="59" width="8" height="8" fill="#fff"/>
+            </svg>
+          </div>
+          <div class="stage-label">Stage 01</div>
+          <h4>Verified Onboarding &amp; AI Parse</h4>
+          <p>Dual Email + Mobile OTP binding, optional masked PAN/Aadhaar, and 10-second WhatsApp intent extraction.</p>
+        </div>
+
+        <!-- Stage 2 -->
+        <div class="stage-card cad-box">
+          <span class="cad-dot tl"></span><span class="cad-dot tr crimson"></span>
+          <div class="node-glyph-wrap">
+            <svg width="88" height="88" viewBox="0 0 88 88" fill="none">
+              <line x1="14" y1="14" x2="74" y2="74" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+              <line x1="74" y1="14" x2="14" y2="74" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+              <rect x="28" y="28" width="32" height="32" transform="rotate(45 44 44)" stroke="rgba(255,42,60,0.6)" stroke-width="1"/>
+              <rect x="36" y="36" width="16" height="16" stroke="#fff" stroke-width="1.2" fill="rgba(255,255,255,0.08)"/>
+              <rect x="40" y="40" width="8" height="8" fill="#FF2A3C"/>
+              <rect x="11" y="11" width="6" height="6" fill="#F59E0B"/>
+              <rect x="71" y="11" width="6" height="6" fill="#F59E0B"/>
+              <rect x="11" y="71" width="6" height="6" fill="#F59E0B"/>
+              <rect x="71" y="71" width="6" height="6" fill="#F59E0B"/>
+            </svg>
+          </div>
+          <div class="stage-label">Stage 02</div>
+          <h4>Statutory &amp; Fairness Shield</h4>
+          <p>IT Act First Schedule exclusion blocker, AI Red-Flag scanner with 1-Click Fix, and EN/HI/MR bilingual consent.</p>
+        </div>
+
+        <!-- Stage 3 -->
+        <div class="stage-card cad-box">
+          <span class="cad-dot tl"></span><span class="cad-dot tr crimson"></span>
+          <div class="node-glyph-wrap">
+            <svg width="88" height="88" viewBox="0 0 88 88" fill="none">
+              <line x1="44" y1="10" x2="44" y2="78" stroke="rgba(255,42,60,0.45)" stroke-width="1"/>
+              <line x1="10" y1="44" x2="78" y2="44" stroke="rgba(255,42,60,0.45)" stroke-width="1"/>
+              <rect x="26" y="26" width="36" height="36" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+              <rect x="35" y="35" width="18" height="18" stroke="#FF2A3C" stroke-width="1.4" fill="rgba(255,42,60,0.22)"/>
+              <rect x="41" y="41" width="6" height="6" fill="#fff"/>
+              <rect x="21" y="40" width="8" height="8" fill="#FF2A3C"/>
+              <rect x="59" y="40" width="8" height="8" fill="#FF2A3C"/>
+              <rect x="40" y="21" width="8" height="8" fill="#FF2A3C"/>
+              <rect x="40" y="59" width="8" height="8" fill="#FF2A3C"/>
+            </svg>
+          </div>
+          <div class="stage-label">Stage 03</div>
+          <h4>Forensic, Biometric &amp; PKI Sign</h4>
+          <p>WebAuthn thumbprint, optional 3-sec video liveness OTP, browser ECDSA P-256 keys, and GPS/IP hash chain.</p>
+        </div>
+
+        <!-- Stage 4 -->
+        <div class="stage-card cad-box">
+          <span class="cad-dot tl"></span><span class="cad-dot tr crimson"></span>
+          <div class="node-glyph-wrap">
+            <svg width="88" height="88" viewBox="0 0 88 88" fill="none">
+              <line x1="14" y1="14" x2="74" y2="74" stroke="rgba(16,185,129,0.45)" stroke-width="1"/>
+              <line x1="74" y1="14" x2="14" y2="74" stroke="rgba(16,185,129,0.45)" stroke-width="1"/>
+              <rect x="30" y="30" width="28" height="28" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+              <rect x="38" y="38" width="12" height="12" fill="#10B981"/>
+              <rect x="11" y="11" width="6" height="6" fill="#fff"/>
+              <rect x="71" y="11" width="6" height="6" fill="#fff"/>
+              <rect x="11" y="71" width="6" height="6" fill="#fff"/>
+              <rect x="71" y="71" width="6" height="6" fill="#fff"/>
+            </svg>
+          </div>
+          <div class="stage-label">Stage 04</div>
+          <h4>3-Page PDF &amp; No-Dues Closure</h4>
+          <p>Self-contained 3-page PDF with BSA Section 63 certificate, live /verify tamper portal, and Trust Score.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       60-SECOND CONTRACT STUDIO + LASER SCANNER (Slides 5–14 · Ref: Image 6)
+       ====================================================================== -->
+  <section id="create">
+    <div class="container">
+      <div class="section-eyebrow"><span class="pulse-dot"></span><span>Interactive 60-Second Studio</span></div>
+      <h2 class="section-title">Draft, audit, biometrically sign &amp; seal your real 3-page PDF.</h2>
+      <p class="section-subtitle">
+        Run the complete live cryptographic pipeline directly in your browser—every hash, ECDSA P-256 signature, QR code, and 3-page BSA Section 63 PDF is generated locally with zero server key exposure.
+      </p>
+
+      <!-- Image 6 Split Laser Scanner Visualization -->
+      <div class="scanner-showcase cad-box">
+        <span class="cad-dot tl"></span><span class="cad-dot tr crimson"></span>
+        <span class="cad-dot bl"></span><span class="cad-dot br"></span>
+        <canvas id="scanner-beam-canvas"></canvas>
+
+        <div class="scanner-left">
+          <div class="code-comment">// compiled preview • scanner • ECDSA P-256</div>
+          <div><span class="code-key">const</span> <span class="code-val">RAW_CHAT</span> = <span id="scanner-chat-snippet">"Hey Rohan, I'll build your portfolio website for ₹12,000..."</span>;</div>
+          <div><span class="code-key">const</span> <span class="code-val">STATUTORY_CHECK</span> = <span class="code-key">IT_ACT_FIRST_SCHEDULE</span>.filter(RAW_CHAT);</div>
+          <div><span class="code-key">const</span> <span class="code-val">SIGNER_KEYPAIR</span> = <span class="code-key">await</span> crypto.subtle.generateKey({ name: <span class="code-val">'ECDSA'</span>, namedCurve: <span class="code-val">'P-256'</span> });</div>
+          <div><span class="code-key">const</span> <span class="code-val">EVENT_HASH</span> = <span class="code-key">sha256</span>(PREV_HASH + PAYLOAD + UTC_IST_CLOCK);</div>
+          <div class="code-comment">// stream dispersed -&gt; cryptographic sealed instrument</div>
+        </div>
+
+        <div class="scanner-right">
+          <div class="sealed-card-preview">
+            <div class="sealed-card-top">
+              <div>
+                <div class="mono" style="font-size:10px; color:#ff6b78; letter-spacing:0.12em;">EASYCONTRACT // BSA SEC. 63</div>
+                <div class="mono" style="font-size:13px; font-weight:600;" id="preview-card-id">EC-2026-8492</div>
+              </div>
+              <div class="chip-svg" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+            <div style="font-size:0.95rem; font-weight:600; margin-bottom:4px;" id="preview-card-cat">Freelance &amp; Service Agreement</div>
+            <div class="mono" style="font-size:12px; color:var(--text-secondary); margin-bottom:14px;" id="preview-card-parties">Aarav Mehta ↔ Rohan Kulkarni</div>
+            <div style="display:flex; justify-content:space-between; align-items:flex-end;">
+              <div>
+                <div class="mono" style="font-size:9.5px; color:var(--text-muted);">CONSIDERATION</div>
+                <div style="font-size:1.35rem; font-weight:700;" id="preview-card-amount">₹12,000</div>
+              </div>
+              <div class="verified-badge" id="preview-card-status">DRAFTING</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5-Step Interactive Studio Shell -->
+      <div class="studio-shell cad-box cad-box-crimson">
+        <span class="cad-dot tl crimson"></span><span class="cad-dot tr crimson"></span>
+        <span class="cad-dot bl crimson"></span><span class="cad-dot br crimson"></span>
+
+        <div class="studio-header">
+          <div>
+            <div class="mono" style="font-size:11px; color:var(--crimson);">ACTIVE SESSION // <span id="studio-contract-id">EC-2026-8492</span></div>
+            <div style="font-size:0.95rem; font-weight:600;" id="studio-step-title">Step 1: Dual-Channel Identity &amp; Confidential Vault</div>
+          </div>
+
+          <div class="studio-stepper" id="studio-stepper">
+            <button class="step-pill active" data-step="1">01. Identity</button>
+            <button class="step-pill" data-step="2">02. AI Parse</button>
+            <button class="step-pill" data-step="3">03. Audit &amp; Law</button>
+            <button class="step-pill" data-step="4">04. Biometric Sign</button>
+            <button class="step-pill" data-step="5">05. Sealed PDF</button>
+          </div>
+        </div>
+
+        <div class="studio-body">
+          <!-- STEP 1: Identity & Privacy (Slide 5) -->
+          <div class="studio-panel active" id="panel-1">
+            <div class="form-grid">
+              <!-- Party A -->
+              <div class="cad-box" style="padding:20px;">
+                <div class="field-label" style="margin-bottom:12px;">
+                  <span style="color:#fff;">Party A (Initiator)</span>
+                  <span class="verified-badge" id="otp-a-status">OTP PENDING</span>
+                </div>
+                <div class="field-group">
+                  <label class="field-label">Full Legal Name</label>
+                  <input class="input" id="pa-name" value="Aarav Mehta" />
+                </div>
+                <div class="field-group">
+                  <label class="field-label">Email Address</label>
+                  <input class="input" id="pa-email" type="email" value="aarav.mehta@example.in" />
+                </div>
+                <div class="field-group">
+                  <label class="field-label">Mobile Number (+91) &amp; 6-Digit OTP</label>
+                  <div class="otp-row">
+                    <input class="input" id="pa-mobile" value="+91 98201 44120" />
+                    <button class="btn btn-secondary btn-sm" id="btn-otp-a" type="button">Verify OTP</button>
+                  </div>
+                </div>
+                <div class="field-group" style="margin-bottom:0;">
+                  <label class="field-label">Optional Masked PAN / Aadhaar (Last 4 Digits Only)</label>
+                  <input class="input mono" id="pa-gov" maxlength="4" placeholder="e.g. 4821" value="4821" />
+                </div>
+              </div>
+
+              <!-- Party B -->
+              <div class="cad-box" style="padding:20px;">
+                <div class="field-label" style="margin-bottom:12px;">
+                  <span style="color:#fff;">Party B (Counterparty)</span>
+                  <span class="verified-badge" id="otp-b-status">OTP PENDING</span>
+                </div>
+                <div class="field-group">
+                  <label class="field-label">Full Legal Name</label>
+                  <input class="input" id="pb-name" value="Rohan Kulkarni" />
+                </div>
+                <div class="field-group">
+                  <label class="field-label">Email Address</label>
+                  <input class="input" id="pb-email" type="email" value="rohan.k@example.in" />
+                </div>
+                <div class="field-group">
+                  <label class="field-label">Mobile Number (+91) &amp; 6-Digit OTP</label>
+                  <div class="otp-row">
+                    <input class="input" id="pb-mobile" value="+91 98190 77305" />
+                    <button class="btn btn-secondary btn-sm" id="btn-otp-b" type="button">Verify OTP</button>
+                  </div>
+                </div>
+                <div class="field-group" style="margin-bottom:0;">
+                  <label class="field-label">Optional Masked PAN / Aadhaar (Last 4 Digits Only)</label>
+                  <input class="input mono" id="pb-gov" maxlength="4" placeholder="e.g. 9104" value="9104" />
+                </div>
+              </div>
+            </div>
+
+            <!-- Zero-Document-Storage Confidential Vault Mode -->
+            <div class="vault-toggle-box">
+              <div>
+                <div style="font-weight:600; font-size:0.96rem;">Zero-Document-Storage Confidential Vault Mode</div>
+                <div class="text-muted" style="font-size:0.84rem;">
+                  Stores only 4 proofs centrally: Contract ID, SHA-256 Document Hash, Signer Public Keys &amp; UTC/IST Timestamps. Zero contract text stored on servers.
+                </div>
+              </div>
+              <label class="switch" aria-label="Toggle Confidential Vault Mode">
+                <input type="checkbox" id="vault-mode-toggle" checked />
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:22px; flex-wrap:wrap; gap:12px;">
+              <button class="btn btn-secondary btn-sm" id="btn-verify-both-otp" type="button">Quick-Verify Both OTPs (Demo)</button>
+              <button class="btn btn-crimson" id="btn-to-step-2" type="button">Continue to AI Chat Parser →</button>
+            </div>
+          </div>
+
+          <!-- STEP 2: 10-Second WhatsApp Parser & 1-Click Templates (Slide 6) -->
+          <div class="studio-panel" id="panel-2">
+            <div class="field-label" style="margin-bottom:10px;">
+              <span>1-Click Contract Templates</span>
+              <button class="btn btn-xs btn-secondary" id="btn-test-excluded" type="button">Test IT Act Blocked Deed</button>
+            </div>
+            <div class="template-grid">
+              <button class="template-btn active" data-tpl="freelance" type="button">
+                <div class="t-title">Freelance Services</div>
+                <div class="t-sub">Web / Dev / Milestones</div>
+              </button>
+              <button class="template-btn" data-tpl="rental" type="button">
+                <div class="t-title">Rental Deposit</div>
+                <div class="t-sub">&le; 11 Months PG / Flat</div>
+              </button>
+              <button class="template-btn" data-tpl="loan" type="button">
+                <div class="t-title">Personal Loan / IOU</div>
+                <div class="t-sub">P2P ₹10K–₹50K</div>
+              </button>
+              <button class="template-btn" data-tpl="event" type="button">
+                <div class="t-title">Event Vendor Deal</div>
+                <div class="t-sub">SLA &amp; Penalties</div>
+              </button>
+            </div>
+
+            <div class="two-col-grid">
+              <div>
+                <div class="field-group">
+                  <label class="field-label">Paste Raw WhatsApp Chat or Deal Terms</label>
+                  <textarea class="textarea mono" id="raw-chat-input">Hey Rohan, I'll build your portfolio website for ₹12,000. Pay ₹4,000 advance today and ₹8,000 on Friday delivery. Includes 2 revisions.</textarea>
+                </div>
+                <button class="btn btn-primary btn-sm" id="btn-run-parse" type="button">⚡ Parse in 10 Seconds</button>
+              </div>
+
+              <div class="cad-box" style="padding:18px;">
+                <div class="mono" style="font-size:11px; color:var(--crimson); margin-bottom:12px;">AI EXTRACTION ENGINE — AUTO-POPULATED FIELDS</div>
+                <div style="display:flex; flex-direction:column; gap:10px; font-size:0.88rem;">
+                  <div>
+                    <span class="mono text-crimson">01 // PARTIES:</span>
+                    <span id="ext-parties">Aarav Mehta (Initiator) | Rohan Kulkarni (Counterparty)</span>
+                  </div>
+                  <div>
+                    <span class="mono text-crimson">02 // CONSIDERATION:</span>
+                    <span id="ext-amount">₹12,000 — M1: ₹4,000 | M2: ₹8,000</span>
+                  </div>
+                  <div>
+                    <span class="mono text-crimson">03 // DELIVERABLES:</span>
+                    <span id="ext-deliverables">Deliverables as agreed with maximum 2 revision round(s).</span>
+                  </div>
+                  <div>
+                    <span class="mono text-crimson">04 // DEADLINE &amp; LAW:</span>
+                    <span id="ext-jurisdiction">Target Completion: Friday | Indian Contract Act, 1872</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div style="display:flex; justify-content:space-between; margin-top:22px;">
+              <button class="btn btn-secondary" data-goto="1" type="button">← Back</button>
+              <button class="btn btn-crimson" id="btn-to-step-3" type="button">Run Statutory &amp; Fairness Audit →</button>
+            </div>
+          </div>
+
+          <!-- STEP 3: Statutory Exclusion Filter, AI Red-Flag & Bilingual (Slides 7 & 8) -->
+          <div class="studio-panel" id="panel-3">
+            <div id="statutory-banner-slot"></div>
+
+            <div class="two-col-grid">
+              <div>
+                <div class="field-label" style="margin-bottom:10px;">
+                  <span>Pre-Signing AI Red-Flag &amp; Fairness Scanner</span>
+                  <span class="mono text-crimson" id="risk-count-label">Scanning...</span>
+                </div>
+                <div id="risk-list-slot"></div>
+              </div>
+
+              <div>
+                <div class="field-label" style="margin-bottom:10px;">
+                  <span>Bilingual Plain-Language Informed Consent</span>
+                </div>
+                <div class="lang-tabs" id="lang-tabs">
+                  <button class="lang-tab active" data-lang="en" type="button">English</button>
+                  <button class="lang-tab" data-lang="hi" type="button">हिन्दी (Hindi)</button>
+                  <button class="lang-tab" data-lang="mr" type="button">मराठी (Marathi)</button>
+                </div>
+                <div class="cad-box" style="padding:18px; min-height:138px; font-size:0.93rem; line-height:1.65;" id="bilingual-summary-box"></div>
+
+                <div style="margin-top:14px; font-size:0.82rem; color:var(--text-muted);">
+                  Embedded directly into the signed record to prove genuine informed consent and prevent "I didn't understand legal English" disputes.
+                </div>
+              </div>
+            </div>
+
+            <div style="display:flex; justify-content:space-between; margin-top:22px;">
+              <button class="btn btn-secondary" data-goto="2" type="button">← Back to Terms</button>
+              <button class="btn btn-crimson" id="btn-to-step-4" type="button">Proceed to Biometric &amp; PKI Signing →</button>
+            </div>
+          </div>
+
+          <!-- STEP 4: Biometric WebAuthn, ECDSA P-256 & 4-Point Forensics (Slides 11–13) -->
+          <div class="studio-panel" id="panel-4">
+            <div class="two-col-grid">
+              <div>
+                <div class="cad-box" style="padding:18px; margin-bottom:14px;">
+                  <div class="field-label" style="margin-bottom:10px;">
+                    <span>Party A Biometric + ECDSA P-256 Sign</span>
+                    <span class="mono" id="sign-a-badge" style="color:var(--text-muted);">AWAITING</span>
+                  </div>
+                  <p style="font-size:0.84rem; color:var(--text-secondary); margin-bottom:12px;">
+                    Triggers device WebAuthn enclave + generates ephemeral ECDSA P-256 keypair inside your browser. Private keys never leave memory.
+                  </p>
+                  <button class="btn btn-crimson btn-sm" id="btn-sign-a" type="button">Sign as Party A (WebAuthn + PKI)</button>
+                  <div class="mono" id="sign-a-meta" style="font-size:10.5px; color:var(--text-muted); margin-top:8px; word-break:break-all;"></div>
+                </div>
+
+                <div class="cad-box" style="padding:18px; margin-bottom:14px;">
+                  <div class="field-label" style="margin-bottom:10px;">
+                    <span>Party B Biometric + ECDSA P-256 Sign</span>
+                    <span class="mono" id="sign-b-badge" style="color:var(--text-muted);">AWAITING</span>
+                  </div>
+                  <button class="btn btn-primary btn-sm" id="btn-sign-b" type="button">Sign as Party B (WebAuthn + PKI)</button>
+                  <div class="mono" id="sign-b-meta" style="font-size:10.5px; color:var(--text-muted); margin-top:8px; word-break:break-all;"></div>
+                </div>
+
+                <div class="cad-box" style="padding:14px 18px; display:flex; justify-content:space-between; align-items:center; gap:12px;">
+                  <div>
+                    <div style="font-size:0.88rem; font-weight:600;">Optional 3-Sec Video Liveness OTP</div>
+                    <div class="mono" style="font-size:11px; color:var(--text-muted);" id="video-liveness-status">Recommended for high-value loans/deposits</div>
+                  </div>
+                  <button class="btn btn-secondary btn-xs" id="btn-open-liveness" type="button">Record Liveness OTP</button>
+                </div>
+              </div>
+
+              <div>
+                <div class="field-label" style="margin-bottom:10px;">
+                  <span>4-Point Live Forensic Capture &amp; Hash Chain</span>
+                  <button class="btn btn-xs btn-secondary" id="btn-refresh-forensics" type="button">Capture Telemetry</button>
+                </div>
+                <div class="forensic-points-grid" style="margin-top:0; margin-bottom:14px;" id="live-forensic-grid"></div>
+
+                <div class="field-label" style="margin-bottom:8px;"><span>Tamper-Evident Hash Chain</span></div>
+                <div class="hash-chain-visual" id="live-hash-chain"></div>
+              </div>
+            </div>
+
+            <div style="display:flex; justify-content:space-between; margin-top:22px;">
+              <button class="btn btn-secondary" data-goto="3" type="button">← Back</button>
+              <button class="btn btn-crimson" id="btn-seal-contract" type="button" disabled>Seal Contract &amp; Generate 3-Page PDF →</button>
+            </div>
+          </div>
+
+          <!-- STEP 5: Sealed 3-Page PDF, QR Code & Stage Demo Tamper Test (Slides 14–15, 19) -->
+          <div class="studio-panel" id="panel-5">
+            <div class="verify-result-authentic" style="margin-bottom:20px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px;">
+              <div>
+                <div class="mono" style="font-size:11px; color:var(--emerald);">CRYPTOGRAPHICALLY SEALED // REGISTERED IN VAULT</div>
+                <h3 style="font-size:1.25rem; margin-top:4px;">Contract <span id="sealed-id-display">EC-2026-8492</span> Ready</h3>
+                <div class="mono" style="font-size:11px; color:var(--text-secondary); margin-top:4px; word-break:break-all;">
+                  PDF SHA-256: <span id="sealed-file-hash">computing...</span>
+                </div>
+              </div>
+              <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                <button class="btn btn-primary" id="btn-download-pdf" type="button">Download 3-Page Legal PDF</button>
+                <button class="btn btn-secondary" id="btn-download-tampered" type="button">Download Tampered Copy (Demo)</button>
+              </div>
+            </div>
+
+            <div class="two-col-grid">
+              <div class="cad-box" style="padding:20px; display:flex; gap:20px; align-items:center;">
+                <canvas id="sealed-qr-canvas" width="144" height="144" style="border:1px solid var(--border-bright); flex-shrink:0;"></canvas>
+                <div>
+                  <div class="mono" style="font-size:11px; color:var(--crimson); margin-bottom:6px;">PAGE 2 EMBEDDED QR PAYLOAD</div>
+                  <pre class="mono" id="sealed-qr-json" style="font-size:10.5px; color:var(--text-secondary); white-space:pre-wrap; word-break:break-all;"></pre>
+                  <button class="btn btn-xs btn-crimson" id="btn-jump-verify" type="button" style="margin-top:10px;">Open in /verify Portal →</button>
+                </div>
+              </div>
+
+              <div class="cad-box" style="padding:20px;">
+                <div class="mono" style="font-size:11px; color:var(--crimson); margin-bottom:10px;">3-PAGE SELF-CONTAINED PDF ARCHITECTURE</div>
+                <ul style="list-style:none; display:flex; flex-direction:column; gap:8px; font-size:0.86rem; color:var(--text-secondary);">
+                  <li><strong style="color:#fff;">Page 1 — Official Digital Agreement:</strong> Parties, milestones, 48-hr cool-off, consent summary &amp; statutory scope.</li>
+                  <li><strong style="color:#fff;">Page 2 — Digital Forensic &amp; PKI Certificate:</strong> WebAuthn IDs, ECDSA hex public keys, GPS/IP, hash chain &amp; QR code.</li>
+                  <li><strong style="color:#fff;">Page 3 — BSA Section 63 Certificate:</strong> Indian Evidence Act Sec. 65A / BSA Sec. 63 admissibility &amp; SHA-256 fingerprint.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       BIOMETRIC TELEMETRY & HASH CHAIN MATRIX (Slides 11–13 · Ref: Image 3)
+       ====================================================================== -->
+  <section id="forensics">
+    <div class="container">
+      <div class="section-eyebrow"><span class="pulse-dot"></span><span>Forensic &amp; PKI Telemetry</span></div>
+      <h2 class="section-title">Cryptographic proof that works even without our servers.</h2>
+      <p class="section-subtitle">
+        What if a database administrator altered a record? Because ECDSA P-256 public keys and the full SHA-256 hash chain are embedded directly on Page 2, truth lives in mathematics—not company servers.
+      </p>
+
+      <!-- Image 3 Bioluminescent Thumbprint -> Dashed Lines -> Numeric Matrix -->
+      <div class="forensics-matrix-box cad-box">
+        <span class="cad-dot tl"></span><span class="cad-dot tr crimson"></span>
+        <span class="cad-dot bl crimson"></span><span class="cad-dot br"></span>
+
+        <div style="height:220px; position:relative;">
+          <canvas id="thumbprint-canvas" style="width:100%; height:100%;"></canvas>
+          <div class="coord-tag" style="position:absolute; bottom:4px; left:6px;">WEBAUTHN // SECURE ENCLAVE</div>
+        </div>
+
+        <div class="dashed-bridge" aria-hidden="true">
+          <div class="dashed-line"><span>ASSERTION</span></div>
+          <div class="dashed-line"><span>ECDSA P-256</span></div>
+          <div class="dashed-line"><span>SHA-256</span></div>
+        </div>
+
+        <div style="height:220px; position:relative;">
+          <canvas id="numeric-matrix-canvas" style="width:100%; height:100%;"></canvas>
+          <div class="coord-tag" style="position:absolute; bottom:4px; right:6px;">NIST SP 800-63B L3</div>
+        </div>
+      </div>
+
+      <div class="two-col-grid" style="margin-top:24px;">
+        <div class="cad-box" style="padding:24px;">
+          <div class="mono" style="font-size:11px; color:var(--crimson); margin-bottom:10px;">4-POINT LIVE FORENSIC CAPTURE</div>
+          <div class="forensic-points-grid" style="margin-top:0;">
+            <div class="forensic-point">
+              <div class="mono text-crimson" style="font-size:11px;">01 // GPS COORDINATES</div>
+              <div style="font-size:0.86rem; color:var(--text-secondary); margin-top:4px;">Exact lat/lon captured at signature moment via navigator.geolocation.</div>
+            </div>
+            <div class="forensic-point">
+              <div class="mono text-crimson" style="font-size:11px;">02 // IP &amp; NETWORK</div>
+              <div style="font-size:0.86rem; color:var(--text-secondary); margin-top:4px;">Public IP, ISP edge node &amp; TLS metadata logged server-side.</div>
+            </div>
+            <div class="forensic-point">
+              <div class="mono text-crimson" style="font-size:11px;">03 // DEVICE FINGERPRINT</div>
+              <div style="font-size:0.86rem; color:var(--text-secondary); margin-top:4px;">OS, user agent, screen resolution &amp; timezone identity snapshot.</div>
+            </div>
+            <div class="forensic-point">
+              <div class="mono text-crimson" style="font-size:11px;">04 // UTC + IST CLOCK</div>
+              <div style="font-size:0.86rem; color:var(--text-secondary); margin-top:4px;">Authoritative server-synced timestamp preventing local clock spoofing.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="cad-box" style="padding:24px;">
+          <div class="mono" style="font-size:11px; color:var(--crimson); margin-bottom:10px;">TAMPER-EVIDENT HASH CHAIN ALGORITHM</div>
+          <pre class="mono" style="background:#050507; border:1px solid var(--border-hairline); padding:14px; font-size:11.5px; color:#f4f4f6; margin-bottom:12px;">Event_Hash = SHA256(
+  Previous_Hash + Payload + Timestamp
+)</pre>
+          <p style="font-size:0.86rem; color:var(--text-secondary); line-height:1.6;">
+            <strong>Genesis &rarr; AI Audited &rarr; Party A Signed &rarr; Party B Signed.</strong> Breaking or backdating any single step invalidates every downstream hash. Dual redundancy stores the chain both inside Page 2 of the PDF and in the Hash-Only Vault.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       PUBLIC /VERIFY PORTAL (Slide 15 · Ref: Image 7 LED Matrix)
+       ====================================================================== -->
+  <section id="verify">
+    <div class="container">
+      <div class="led-matrix-header cad-box">
+        <span class="cad-dot tl crimson"></span><span class="cad-dot br crimson"></span>
+        <canvas id="led-matrix-canvas"></canvas>
+        <div class="led-matrix-overlay">
+          <div class="mono" style="font-size:11px; color:var(--crimson); letter-spacing:0.12em;">PUBLIC /VERIFY PORTAL // NO LOGIN REQUIRED</div>
+          <h2 style="font-family:var(--font-sans); font-size:1.55rem; margin-top:4px;">Change one comma or rupee digit, and EasyContract catches it instantly.</h2>
+        </div>
+      </div>
+
+      <div class="two-col-grid">
+        <!-- Mode 1: QR / Contract ID Lookup -->
+        <div class="cad-box" style="padding:24px;">
+          <div class="mono" style="font-size:11px; color:var(--crimson); margin-bottom:8px;">MODE 1 // QR SCAN OR CONTRACT ID LOOKUP</div>
+          <h3 style="font-size:1.15rem; margin-bottom:12px;">Inspect Sealed Vault Metadata</h3>
+          <div class="otp-row" style="margin-bottom:12px;">
+            <input class="input mono" id="verify-id-input" placeholder="EC-2026-8492" value="EC-2026-8492" />
+            <button class="btn btn-crimson btn-sm" id="btn-lookup-id" type="button">Lookup ID</button>
+          </div>
+          <div id="verify-lookup-result" style="font-size:0.86rem;"></div>
+        </div>
+
+        <!-- Mode 2: Drag-and-Drop SHA-256 PDF Tamper Detector -->
+        <div class="cad-box" style="padding:24px;">
+          <div class="mono" style="font-size:11px; color:var(--crimson); margin-bottom:8px;">MODE 2 // CLIENT-SIDE SHA-256 TAMPER DETECTOR</div>
+          <h3 style="font-size:1.15rem; margin-bottom:12px;">Drop Any PDF to Verify Byte Integrity</h3>
+
+          <div class="dropzone" id="pdf-dropzone">
+            <input type="file" id="pdf-file-input" accept=".pdf,application/pdf" hidden />
+            <div style="font-size:1rem; font-weight:600; margin-bottom:6px;">Drag &amp; drop PDF here or click to browse</div>
+            <div class="mono" style="font-size:11px; color:var(--text-muted);">
+              Browser computes SHA-256 locally via Web Crypto API — zero full-text upload
+            </div>
+          </div>
+
+          <div id="verify-tamper-result" style="margin-top:16px;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       POST-SIGNING LIFECYCLE & TRUST SCORE (Slides 16–17)
+       ====================================================================== -->
+  <section id="lifecycle">
+    <div class="container">
+      <div class="section-eyebrow"><span class="pulse-dot"></span><span>Post-Signing Lifecycle &amp; Trust Network</span></div>
+      <h2 class="section-title">Protecting both parties until the deal is completely fulfilled.</h2>
+      <p class="section-subtitle">
+        Legacy e-sign platforms stop at signature capture. EasyContract tracks UPI milestones, versioned amendments, and official No-Dues closures—turning completed deals into a verifiable Trust Score.
+      </p>
+
+      <div class="lifecycle-chain">
+        <div class="lifecycle-node active">
+          <div class="mono text-crimson" style="font-size:10px;">01</div>
+          <div style="font-weight:600; font-size:0.88rem;">Contract Signed</div>
+        </div>
+        <div class="lifecycle-node active" id="lc-node-2">
+          <div class="mono text-crimson" style="font-size:10px;">02</div>
+          <div style="font-weight:600; font-size:0.88rem;">Milestones Tracked</div>
+        </div>
+        <div class="lifecycle-node" id="lc-node-3">
+          <div class="mono text-crimson" style="font-size:10px;">03</div>
+          <div style="font-weight:600; font-size:0.88rem;">Addendum v2</div>
+        </div>
+        <div class="lifecycle-node" id="lc-node-4">
+          <div class="mono text-crimson" style="font-size:10px;">04</div>
+          <div style="font-weight:600; font-size:0.88rem;">No-Dues Closure</div>
+        </div>
+        <div class="lifecycle-node" id="lc-node-5">
+          <div class="mono text-crimson" style="font-size:10px;">05</div>
+          <div style="font-weight:600; font-size:0.88rem;">Trust Score Updated</div>
+        </div>
+      </div>
+
+      <div class="two-col-grid">
+        <!-- Interactive Milestones + Addendum + No-Dues Console -->
+        <div class="cad-box" style="padding:24px;">
+          <div class="mono" style="font-size:11px; color:var(--crimson); margin-bottom:12px;">LIVE LIFECYCLE CONSOLE // <span id="lc-contract-id">EC-2026-8492</span></div>
+
+          <div class="field-group">
+            <label class="field-label">Milestone &amp; UPI Payment Tracker (Attach UTR / UPI Ref ID)</label>
+            <div class="otp-row">
+              <input class="input mono" id="upi-ref-input" placeholder="e.g. UPI/434512890123" value="UPI/434512890123" />
+              <button class="btn btn-primary btn-sm" id="btn-log-upi" type="button">Log UPI Payment</button>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label class="field-label">Mutual Amendment Addendum (Appends v2 without overwriting v1)</label>
+            <div class="otp-row">
+              <input class="input" id="addendum-input" placeholder="e.g. Extend delivery deadline by 48 hours" value="Extend final delivery by 48 hours with mutual consent." />
+              <button class="btn btn-secondary btn-sm" id="btn-add-amendment" type="button">Append Addendum v2</button>
+            </div>
+          </div>
+
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; margin-top:16px; padding-top:16px; border-top:1px solid var(--border-hairline);">
+            <div>
+              <div style="font-weight:600; font-size:0.92rem;">Official "No-Dues" Closure Certificate</div>
+              <div class="mono" style="font-size:11px; color:var(--text-muted);" id="nodues-status">Awaiting final milestone closure</div>
+            </div>
+            <button class="btn btn-crimson btn-sm" id="btn-issue-nodues" type="button">Sign No-Dues Closure</button>
+          </div>
+
+          <div id="lifecycle-log" class="hash-chain-visual" style="margin-top:16px;"></div>
+        </div>
+
+        <!-- EasyContract Trust Score & Portable Badge -->
+        <div class="trust-badge-card cad-box">
+          <span class="cad-dot tl crimson"></span><span class="cad-dot br crimson"></span>
+          <div class="mono" style="font-size:11px; color:#ff6b78; letter-spacing:0.1em; margin-bottom:10px;">PORTABLE REPUTATION BADGE</div>
+          <div style="display:flex; align-items:baseline; gap:14px; margin-bottom:14px;">
+            <div class="trust-score-big" id="trust-score-pct">99%</div>
+            <div>
+              <div style="font-weight:600;">On-Time Fulfillment</div>
+              <div class="mono" style="font-size:12px; color:var(--text-secondary);" id="trust-stats-line">14 Completed Contracts • 0 Disputes • ₹2.4L Total Value</div>
+            </div>
+          </div>
+
+          <p style="font-size:0.88rem; color:var(--text-secondary); margin-bottom:18px; line-height:1.6;">
+            Scores are computed exclusively from mutually signed No-Dues Closure Certificates—mathematically impossible to fake with paid reviews. Freelancers embed this badge on LinkedIn &amp; portfolios; NBFC micro-lenders can query the API for creditworthiness.
+          </p>
+
+          <div style="background:#050507; border:1px solid var(--border-hairline); padding:12px 14px; border-radius:8px; margin-bottom:14px;">
+            <div class="mono" style="font-size:10.5px; color:var(--text-muted); margin-bottom:4px;">EMBEDDABLE VERIFIED BADGE SNIPPET</div>
+            <code class="mono" style="font-size:11px; color:#f4f4f6; word-break:break-all;" id="badge-snippet-code">&lt;a href="/verify?profile=aarav-mehta"&gt;EasyContract Verified: 99% Fulfillment (14 Deals)&lt;/a&gt;</code>
+          </div>
+
+          <button class="btn btn-secondary btn-sm" id="btn-copy-badge" type="button">Copy Trust Badge Snippet</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       COMPETITIVE MATRIX, PRICING & ROADMAP (Slides 18–20)
+       ====================================================================== -->
+  <section id="pricing">
+    <div class="container">
+      <div class="section-eyebrow"><span class="pulse-dot"></span><span>Competitive Advantage &amp; Economics</span></div>
+      <h2 class="section-title">Purpose-built for the ₹500–₹5L micro-agreement market.</h2>
+      <p class="section-subtitle">
+        Enterprise e-sign tools assume pre-drafted PDFs and corporate legal teams. EasyContract combines AI risk auditing, court-grade cryptography, and post-deal lifecycle management in one mobile-first tool.
+      </p>
+
+      <div class="comparison-table-wrap">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Capability</th>
+              <th>WhatsApp / Paper</th>
+              <th>DocuSign / Adobe Sign</th>
+              <th class="ec-col">EasyContract</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Creation Speed &amp; UX</td>
+              <td>Unstructured chat / manual typing</td>
+              <td>Requires pre-made PDF upload</td>
+              <td class="ec-col">10-second WhatsApp chat parser + 1-click templates</td>
+            </tr>
+            <tr>
+              <td>Pre-Signing Risk Audit</td>
+              <td>Zero protection</td>
+              <td>None</td>
+              <td class="ec-col">AI Red-Flag Auditor + Hindi/Marathi/English summary</td>
+            </tr>
+            <tr>
+              <td>Biometric &amp; Forensic Proof</td>
+              <td>None</td>
+              <td>Basic email + IP log only</td>
+              <td class="ec-col">WebAuthn + ECDSA PKI + GPS/IP + Hash Chain + Video Liveness</td>
+            </tr>
+            <tr>
+              <td>Tamper Detection</td>
+              <td>Easily edited PDFs — no detection</td>
+              <td>Central server lock-in</td>
+              <td class="ec-col">Drag-and-Drop SHA-256 + Hash-Only Confidential Vault</td>
+            </tr>
+            <tr>
+              <td>Indian Legal Compliance</td>
+              <td>None</td>
+              <td>Generic global e-sign</td>
+              <td class="ec-col">IT Act Sec. 3 + First Schedule Filter + BSA Sec. 63</td>
+            </tr>
+            <tr>
+              <td>Post-Deal Lifecycle</td>
+              <td>None after signing</td>
+              <td>Signing only — no milestones</td>
+              <td class="ec-col">UPI Milestone Tracker + Addendum v2 + No-Dues Trust Score</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Monetization & Unit Economics (Slide 20) -->
+      <div class="three-col-grid" style="margin-top:44px;">
+        <div class="pricing-card cad-box">
+          <div>
+            <div class="mono text-muted" style="font-size:11px; margin-bottom:8px;">TIER 01 // GRASSROOTS FLYWHEEL</div>
+            <h3 style="font-size:1.35rem;">Free Forever</h3>
+            <div style="font-size:2rem; font-weight:700; margin:12px 0;">₹0 <span class="text-muted" style="font-size:0.9rem; font-weight:400;">/ month</span></div>
+            <p style="font-size:0.88rem; color:var(--text-secondary);">Unlimited standard micro-contracts, 10-sec WhatsApp parsing, AI Red-Flag audit, BSA Sec. 63 PDF, and public /verify tamper detection.</p>
+          </div>
+          <a href="#create" class="btn btn-secondary btn-sm" style="margin-top:20px;">Start Free</a>
+        </div>
+
+        <div class="pricing-card cad-box featured">
+          <div>
+            <div class="mono text-crimson" style="font-size:11px; margin-bottom:8px;">TIER 02 // POWER CREATORS &amp; SMES</div>
+            <h3 style="font-size:1.35rem;">EasyContract Pro</h3>
+            <div style="font-size:2rem; font-weight:700; margin:12px 0;">₹199 <span class="text-muted" style="font-size:0.9rem; font-weight:400;">/ month</span></div>
+            <p style="font-size:0.88rem; color:var(--text-secondary);">Confidential Hash-Only Vault, custom branding, bulk vendor agreements, verified Trust Score badge, and priority support.</p>
+          </div>
+          <a href="#create" class="btn btn-crimson btn-sm" style="margin-top:20px;">Launch Pro Vault</a>
+        </div>
+
+        <div class="pricing-card cad-box">
+          <div>
+            <div class="mono text-muted" style="font-size:11px; margin-bottom:8px;">TIER 03 // B2B &amp; FINTECH</div>
+            <h3 style="font-size:1.35rem;">API &amp; B2B Licensing</h3>
+            <div style="font-size:2rem; font-weight:700; margin:12px 0;">₹5K–50K <span class="text-muted" style="font-size:0.9rem; font-weight:400;">/ month</span></div>
+            <p style="font-size:0.88rem; color:var(--text-secondary);">White-label contract API for freelance marketplaces, PG/rental platforms, and NBFC micro-lender Trust Score credit checks.</p>
+          </div>
+          <a href="#verify" class="btn btn-secondary btn-sm" style="margin-top:20px;">Inspect API Specs</a>
+        </div>
+      </div>
+
+      <div class="kpi-strip">
+        <div class="kpi-card">
+          <div class="kpi-val">₹0.50</div>
+          <div style="font-weight:600; margin-top:4px;">Cost Per Contract</div>
+          <div class="text-muted" style="font-size:0.84rem;">Hash-only vault storage cost at scale</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-val">85%+</div>
+          <div style="font-weight:600; margin-top:4px;">Gross Margin</div>
+          <div class="text-muted" style="font-size:0.84rem;">At 100K contracts/month volume</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-val">3–5&times;</div>
+          <div style="font-weight:600; margin-top:4px;">Network Effect</div>
+          <div class="text-muted" style="font-size:0.84rem;">Viral Trust Score adoption multiplier</div>
+        </div>
+      </div>
+
+      <!-- Product Roadmap (Slide 20) -->
+      <div class="three-col-grid" style="margin-top:28px;">
+        <div class="cad-box" style="padding:20px;">
+          <div class="mono text-crimson" style="font-size:11px; margin-bottom:6px;">01 // Q1–Q2 2026</div>
+          <h4>Native WhatsApp Business Bot</h4>
+          <p style="font-size:0.86rem; color:var(--text-secondary); margin-top:6px;">1-tap contract creation and biometric signing directly inside WhatsApp for 500M+ Indian users.</p>
+        </div>
+        <div class="cad-box" style="padding:20px;">
+          <div class="mono text-crimson" style="font-size:11px; margin-bottom:6px;">02 // Q3–Q4 2026</div>
+          <h4>Aadhaar eSign &amp; UPI AutoPay Escrow</h4>
+          <p style="font-size:0.86rem; color:var(--text-secondary); margin-top:6px;">UIDAI-backed identity verification and automatic escrow fund release upon dual-party milestone sign-off.</p>
+        </div>
+        <div class="cad-box" style="padding:20px;">
+          <div class="mono text-crimson" style="font-size:11px; margin-bottom:6px;">03 // 2027 &amp; BEYOND</div>
+          <h4>NBFC Credit API &amp; SEA Expansion</h4>
+          <p style="font-size:0.86rem; color:var(--text-secondary); margin-top:6px;">Trust Score creditworthiness API for unbanked borrowers and expansion to Southeast Asian micro-SME markets.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container" style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;">
+      <div>
+        <div style="font-weight:600; font-size:1.05rem;">EasyContract <span class="text-crimson">//</span> Team Quantum Minds</div>
+        <div class="text-muted" style="font-size:0.85rem;">Because everyday trust shouldn't need a lawyer.</div>
+      </div>
+      <div class="mono text-dim" style="font-size:11px;">
+        NEXT.JS / WEB CRYPTO ECDSA P-256 / WEBAUTHN / BSA SEC. 63 / IT ACT 2000
+      </div>
+    </div>
+  </footer>
+
+  <!-- 3-Second Video Liveness Consent Modal (Slide 11) -->
+  <div class="modal-backdrop" id="liveness-modal" role="dialog" aria-modal="true" aria-labelledby="liveness-title">
+    <div class="modal-card cad-box">
+      <span class="cad-dot tl crimson"></span><span class="cad-dot br crimson"></span>
+      <div class="mono text-crimson" style="font-size:11px; margin-bottom:6px;">OPTIONAL 3-SEC VIDEO LIVENESS CONSENT</div>
+      <h3 id="liveness-title" style="font-size:1.25rem; margin-bottom:10px;">Randomized Spoken OTP Challenge</h3>
+      <p style="font-size:0.88rem; color:var(--text-secondary); margin-bottom:16px;">
+        Eliminates "someone else unlocked my phone" claims on high-value loans or deposits. Read the randomized prompt aloud:
+      </p>
+      <div style="background:#050507; border:1px solid var(--crimson-border); padding:16px; border-radius:8px; text-align:center; margin-bottom:18px;">
+        <div class="mono" style="font-size:11px; color:var(--text-muted);">SPEAK ALOUD FOR 3 SECONDS</div>
+        <div style="font-size:1.05rem; font-weight:600; margin-top:6px;" id="liveness-prompt-text">
+          "I confirm EasyContract #EC-2026-8492 · OTP 4829"
+        </div>
+      </div>
+      <div style="display:flex; justify-content:flex-end; gap:10px;">
+        <button class="btn btn-secondary btn-sm" id="btn-close-liveness" type="button">Cancel</button>
+        <button class="btn btn-crimson btn-sm" id="btn-confirm-liveness" type="button">Confirm Liveness Artifact</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/qr.js"></script>
+  <script src="js/crypto-engine.js"></script>
+  <script src="js/parser-engine.js"></script>
+  <script src="js/pdf-engine.js"></script>
+  <script src="js/canvas-fx.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
